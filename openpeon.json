@@ -2,8 +2,8 @@
   "cesp_version": "1.0",
   "name": "ua-memes",
   "display_name": "Українські меми",
-  "version": "1.0.0",
-  "description": "Ukrainian internet and political meme sounds mapped to coding events. Viral catchphrases, TV gaffes and soundboard classics. Curated third-party clips — no ownership claimed, see ATTRIBUTION.md. Personal, non-commercial use.",
+  "version": "1.0.1",
+  "description": "Ukrainian internet and political meme sounds mapped to coding events. Viral catchphrases, TV gaffes and soundboard classics. Contains strong language. Curated third-party clips — no ownership claimed, see ATTRIBUTION.md. Personal, non-commercial use.",
   "author": {
     "name": "canya145",
     "github": "canya145"
@@ -14,47 +14,47 @@
     "session.start": {
       "sounds": [
         {
-          "file": "sounds/Я-живий.wav",
+          "file": "sounds/Ya-zhyvyi.wav",
           "label": "I am alive, awake, here",
           "sha256": "95588518b0513b2285fdfb8f673a8659e6023b8a5717891a4a3f6e6091066db9"
         },
         {
-          "file": "sounds/Юля-Юля.wav",
+          "file": "sounds/Yulia-Yulia.wav",
           "label": "crowd chanting a name, arrival",
           "sha256": "fce3014aba13197bb8d37c3eb6606780142f184c00bc520c2f0d43faf7eb974f"
         },
         {
-          "file": "sounds/Ми-на-жаль-з-вами-не-знайомі-так-Я-не-знаю-ваш.wav",
+          "file": "sounds/My-na-zhal-z-vamy-ne-znaiomi-tak-Ya-ne-znaiu-vash.wav",
           "label": "we have not met, hello, who are you",
           "sha256": "57300f35d91a89bc0c370a12f269586f0247683b224553b99d831bd76a64c010"
         },
         {
-          "file": "sounds/Заходи-до-хати-Бабай.wav",
+          "file": "sounds/Zakhody-do-khaty-Babai.wav",
           "label": "come in, hello, welcome",
           "sha256": "7ace2f39395b50258c96d183d37f43fe0af7445b497e621ad3ed25a9c8c23381"
         },
         {
-          "file": "sounds/А-сьогодні-на-завтрашній-день-не-всі-можуть.wav",
+          "file": "sounds/A-sohodni-na-zavtrashnii-den-ne-vsi-mozhut.wav",
           "label": "today about tomorrow, hello, rambling",
           "sha256": "c258bdf93b074280d828b1e9a0d28ce9d7552c67d1ee2ff5257d7e3cdbbcdb89"
         },
         {
-          "file": "sounds/Хто-я-Рижа-Мавпа.wav",
+          "file": "sounds/Khto-ya-Ryzha-Mavpa.wav",
           "label": "who am I, hello, awake",
           "sha256": "437348d2da12cc85eeff18cc4972dd4549c7b2998ac48c9f664c4b843a769fd5"
         },
         {
-          "file": "sounds/Я-з-багатої.wav",
+          "file": "sounds/Ya-z-bahatoi.wav",
           "label": "I am from a rich family, proud, great",
           "sha256": "515a689de8236b5e082e4a04879dcaddef5dd5f7df63379350cdc1fb8f12399b"
         },
         {
-          "file": "sounds/Я-живий-я-сильний-я-мотиватор.wav",
+          "file": "sounds/Ya-zhyvyi-ya-sylnyi-ya-motyvator.wav",
           "label": "I am alive and strong, proud, great",
           "sha256": "1b1163a1899e5d3e53360b114c20d1936878b0435f0cfb31f648b8a462dad7e5"
         },
         {
-          "file": "sounds/Зіпсував-шикарне-настроєння.wav",
+          "file": "sounds/Zipsuvav-shykarne-nastroiennia.wav",
           "label": "ruined my good mood, bad",
           "sha256": "c375e7ac99a541eea0ea2646245c27fbe5f7e3d285d970a0e0e5b0d03f07ac2b"
         }
@@ -63,92 +63,92 @@
     "input.required": {
       "sounds": [
         {
-          "file": "sounds/АСТАНАВІТЄСЬ.wav",
+          "file": "sounds/ASTANAVITIES.wav",
           "label": "stop, need human, help",
           "sha256": "1ccefaeb21be5266963550a10b4056e446e095f00e81d4f6c9f8b94f3d87369f"
         },
         {
-          "file": "sounds/Ти-зрозумів-чи-ні.wav",
+          "file": "sounds/Ty-zrozumiv-chy-ni.wav",
           "label": "did you understand, question, answer",
           "sha256": "f02db90fc93a7457b6c9402478f5c92f8ee6b09d4fbbbebbd9d3c61e8c2e5d4b"
         },
         {
-          "file": "sounds/Забули-про-це.wav",
+          "file": "sounds/Zabuly-pro-tse.wav",
           "label": "you forgot about this, waiting, reminder",
           "sha256": "2c3b18d60c93a5802d2f7264804fdc119f3d615357c05b12b3fd8e4c6ba8eac8"
         },
         {
-          "file": "sounds/ДУМАЙ-ТЕ.wav",
+          "file": "sounds/DUMAI-TE.wav",
           "label": "think about it, question",
           "sha256": "0de7fbc2ba794b79fdfde3a02df7a8f9cf5bf5150a36452d6acf1be06e61b2fa"
         },
         {
-          "file": "sounds/Слух-скажи-тебе-понятна-чи.wav",
+          "file": "sounds/Slukh-skazhy-tebe-poniatna-chy.wav",
           "label": "is that clear to you, question",
           "sha256": "47fb42f8ecc4ceae72d6fa2ae465f99ea8267652909ffda87a70eed2da6592d6"
         },
         {
-          "file": "sounds/Правильна-чець-це-чи-неправильна.wav",
+          "file": "sounds/Pravylna-chets-tse-chy-nepravylna.wav",
           "label": "is this right or wrong, question",
           "sha256": "13ea895be8c977c68bb87ed942cba278fbe145cf1013c3055954fc33b73c3d3e"
         },
         {
-          "file": "sounds/Хто-це-сказав.wav",
+          "file": "sounds/Khto-tse-skazav.wav",
           "label": "who said that, question",
           "sha256": "2d80c852d60985b508ead8f896c4d45fbab29699259fe9db30ac65b91f2b877c"
         },
         {
-          "file": "sounds/Ви-забули-про-це-Я-вам-трошки-напамятаю.wav",
+          "file": "sounds/Vy-zabuly-pro-tse-Ya-vam-troshky-napamiataiu.wav",
           "label": "you forgot, let me remind you, waiting",
           "sha256": "434f7f5f131cf04b0029f6e37937c10b75e369824165a2ff1a1e377111f8371f"
         },
         {
-          "file": "sounds/Холодно-зимно-мряка-темно.wav",
+          "file": "sounds/Kholodno-zymno-mriaka-temno.wav",
           "label": "cold dark and gloomy, tired",
           "sha256": "76d069b384a15b063b6c5f7bb5918378d7d84445448db055d2686649c985aabd"
         },
         {
-          "file": "sounds/Я-маленький-гвинтик.wav",
+          "file": "sounds/Ya-malenkyi-hvyntyk.wav",
           "label": "I am a small cog, tired, too much",
           "sha256": "3808abbc5853beb5f3536915e4afd07876827f6bfe8956df21517248cd2b5801"
         },
         {
-          "file": "sounds/А-я-шо-робить.wav",
+          "file": "sounds/A-ya-sho-robyt.wav",
           "label": "what am I to do, tired, stuck",
           "sha256": "38aac3d1a016ee5221b8104cf2fc0c31967cae08f139d2e39d2a43d9dece8c67"
         },
         {
-          "file": "sounds/Давай-по-новой-Миша-все-хуйня-2.wav",
+          "file": "sounds/Davai-po-novoi-Mysha-vse-khuinia-2.wav",
           "label": "start over, it is all rubbish, failed",
           "sha256": "2c01f9a7150a039d847934e74fb2ec6fb23416600cd06baef6399a0d89c04b93"
         },
         {
-          "file": "sounds/Тексти-пишіть-нормально-пишіть-херню.wav",
+          "file": "sounds/Teksty-pyshit-normalno-pyshit-kherniu.wav",
           "label": "write it properly, you wrote nonsense, wrong",
           "sha256": "d0c9651e9d21dae7b0337970eb91beda0d486f26a594a4b5663984baa6f4b1c8"
         },
         {
-          "file": "sounds/Я-тебе-умножу-на-ноль-Ти-тебе-ясно.wav",
+          "file": "sounds/Ya-tebe-umnozhu-na-nol-Ty-tebe-yasno.wav",
           "label": "I will multiply you by zero, stop, threat",
           "sha256": "195340820c9d453916aba19160d8f1a95ed656e74d99e4abf2055d453f11b16f"
         },
         {
-          "file": "sounds/Хто-ти-є-такий-Ти-кнопка-блядь.wav",
+          "file": "sounds/Khto-ty-ye-takyi-Ty-knopka-bliad.wav",
           "label": "who are you, you are a button, stop",
           "sha256": "53412e0088278f7fd7a43fb4c415c874639a1d7f16fc1ec888027dc905f6c21e"
         },
         {
-          "file": "sounds/Віддай-сало.wav",
+          "file": "sounds/Viddai-salo.wav",
           "label": "give it back, demanding, impatient",
           "sha256": "3897069177632588d7c6ce02f96fbaabf21d4f1879d726d4a2d2c3f8a0b93b8b"
         },
         {
-          "file": "sounds/Миша-скажи-чо-ти-такий-умний.wav",
+          "file": "sounds/Mysha-skazhy-cho-ty-takyi-umnyi.wav",
           "label": "why are you so clever, stop, read what you are given",
           "sha256": "de3032d4ee1d473d3bd95d2b0ca0803b76c032e8f6932b8511e9569df91b4ef8"
         },
         {
-          "file": "sounds/У-мене-є-колізія.wav",
+          "file": "sounds/U-mene-ye-koliziia.wav",
           "label": "wordplay rant, impatient",
           "sha256": "4bce0dea381f0eadd8636cf09d9def8ffdb5f64039f8b1741d4336cddf237806"
         }
@@ -157,57 +157,57 @@
     "task.acknowledge": {
       "sounds": [
         {
-          "file": "sounds/Батя-я-стараюсь.wav",
+          "file": "sounds/Batia-ya-staraius.wav",
           "label": "dad I am trying, on it, okay",
           "sha256": "529775ead9573fdf8adbbf42968687d2a49d83c653d213fe56a4eaf038f4a317"
         },
         {
-          "file": "sounds/Я-вхожу-завжди-через-двері.wav",
+          "file": "sounds/Ya-vkhozhu-zavzhdy-cherez-dveri.wav",
           "label": "I always come in through the door, okay",
           "sha256": "e585c738af6bc603e7567b0e8f24949d1a7b0c6170b786f2a5944e33adb7b659"
         },
         {
-          "file": "sounds/Ми-сделаємо-Харьков-чистим-і-благоустроеним.wav",
+          "file": "sounds/My-sdelaiemo-Kharkov-chystym-i-blahoustroenym.wav",
           "label": "we will make it clean, on it, okay",
           "sha256": "7168bc829635658ef12a8c88728c09b29422f6b8a38b45bab81adc5662a615c6"
         },
         {
-          "file": "sounds/Чекайте-скоро-всі-все-побачите.wav",
+          "file": "sounds/Chekaite-skoro-vsi-vse-pobachyte.wav",
           "label": "wait, soon everyone will see, on it",
           "sha256": "bb6a476312aa57875484e1f2d6b74c257fc2821ce032364605607e43d25b5d2a"
         },
         {
-          "file": "sounds/Давай-поїхали-покатаємо.wav",
+          "file": "sounds/Davai-poikhaly-pokataiemo.wav",
           "label": "let us go, on it, okay",
           "sha256": "72a47e41fbadcbda11e08b61ff7f6fb1ae03f003cfb64b544091f78dbb4a0a8f"
         },
         {
-          "file": "sounds/Літаки-летять-будем-всіх.wav",
+          "file": "sounds/Litaky-letiat-budem-vsikh.wav",
           "label": "planes are flying, done, boom",
           "sha256": "c951abbf78bdc4b67a34b059e20f8cebf2a67367e0dfb162f8efb1cc96c7a85f"
         },
         {
-          "file": "sounds/Давайте-по-новой-Поехали.wav",
+          "file": "sounds/Davaite-po-novoi-Poekhaly.wav",
           "label": "start over from the beginning, again, retry",
           "sha256": "aa02a328bf1fcc17aba90f7382edf76daf2ae9bf59799425ae3d82e302d785df"
         },
         {
-          "file": "sounds/Ну-це-просто-постна-хуйня-какая-то-блять.wav",
+          "file": "sounds/Nu-tse-prosto-postna-khuinia-kakaia-to-bliat.wav",
           "label": "this is rubbish, bad, wrong",
           "sha256": "b64df47f39293e4e705491dc7b8b7d172b20a9bab0c36b19393c88adbf92e8db"
         },
         {
-          "file": "sounds/Я-з-ганьбою-жити-не-буду.wav",
+          "file": "sounds/Ya-z-hanboiu-zhyty-ne-budu.wav",
           "label": "I will not live with this shame, bad",
           "sha256": "c472717b9b614a6e3dc31076649fca01b7c4bde6a97f901df4d7f056b9484b33"
         },
         {
-          "file": "sounds/Миша-все-переписуємо-у-тебе-скучно.wav",
+          "file": "sounds/Mysha-vse-perepysuiemo-u-tebe-skuchno.wav",
           "label": "rewrite everything, boring, redo",
           "sha256": "4b2d59a7fdfb1e4fdf876043ced00bb0fa871fb77388ec3129b0daed2ada94b4"
         },
         {
-          "file": "sounds/Це-ж-було-вже.wav",
+          "file": "sounds/Tse-zh-bulo-vzhe.wav",
           "label": "this happened already, again, impatient",
           "sha256": "2f801df0b85678bd7077b2589ff99f913cede98880e99e61db68cabd432a3ee6"
         },
@@ -217,7 +217,7 @@
           "sha256": "bc3db2cd11cbbdba0b5600f8bd9bae2d5a8120fde2da4b97d6d14a03f4a3797b"
         },
         {
-          "file": "sounds/Задовбали-скотиняки.wav",
+          "file": "sounds/Zadovbaly-skotyniaky.wav",
           "label": "you have worn me out, stop, impatient",
           "sha256": "39f7f5028c58204fef9025ce8b2ac7a84965b4f63cfffc9162603dcb48a308dd"
         }
@@ -226,52 +226,52 @@
     "task.complete": {
       "sounds": [
         {
-          "file": "sounds/Все.wav",
+          "file": "sounds/Vse.wav",
           "label": "done, finished, that is it",
           "sha256": "ac8317a340afdcbc41871f8528e6936a3df15816caf0cee045221a92d047fefa"
         },
         {
-          "file": "sounds/Мало-хто-може-це-робити.wav",
+          "file": "sounds/Malo-khto-mozhe-tse-robyty.wav",
           "label": "few people can do this, hard, great",
           "sha256": "ac8aec06243a95933624caaa7cbf14ba3f29d5e645896231ecf3c25d2daa7c3c"
         },
         {
-          "file": "sounds/Та-я-ж-закінчив-Ну-так-що-що-ти-закінчив.wav",
+          "file": "sounds/Ta-ya-zh-zakinchyv-Nu-tak-shcho-shcho-ty-zakinchyv.wav",
           "label": "I finished, done, so what",
           "sha256": "a64cecd235582525f4fa13effcd7d3b8cf9db4fc9f07245bb1942e38ade9874e"
         },
         {
-          "file": "sounds/Що-ви-зараз-бачите-перед-собою-Це-скарб.wav",
+          "file": "sounds/Shcho-vy-zaraz-bachyte-pered-soboiu-Tse-skarb.wav",
           "label": "what you see is a treasure, amazing, proud",
           "sha256": "76e9aa03f8706124afde4d538564d62af0860235363ced66ab925a51a1969738"
         },
         {
-          "file": "sounds/Наконець-то-я-дожився.wav",
+          "file": "sounds/Nakonets-to-ya-dozhyvsia.wav",
           "label": "finally, done at last, complete",
           "sha256": "e6d86bd6005890e9afa09847f4637b981e5cc2471e6a0ac0462bb656259f5ec1"
         },
         {
-          "file": "sounds/Слава-Україні-Слава-нації-І-пиздець.wav",
+          "file": "sounds/Slava-Ukraini-Slava-natsii-I-pyzdets.wav",
           "label": "glory to Ukraine, done, finished",
           "sha256": "baea156e82ca0c1eb99a3dfe5eb58d0be9c61b6c96ab21e1d64fef92ba80cb06"
         },
         {
-          "file": "sounds/Єбать-сказка-та-ти-шо-єбать.wav",
+          "file": "sounds/Yebat-skazka-ta-ty-sho-yebat.wav",
           "label": "no way really, disbelief, impatient",
           "sha256": "88642f1409afbf7ba46895ba7a3c3cfb3f16bccdd1f6ab4d62e26a249b35abdd"
         },
         {
-          "file": "sounds/Блядь-що-ти-сказав-жилий-до-мая-начав.wav",
+          "file": "sounds/Bliad-shcho-ty-skazav-zhylyi-do-maia-nachav.wav",
           "label": "what did you say, angry, stop",
           "sha256": "7eba01434e9acd5d12e798b9cd0dc740a5ccef908eff5c4b0d3c99ac2b0e16b2"
         },
         {
-          "file": "sounds/Эту-програму-ми-создавали-для-того.wav",
+          "file": "sounds/Etu-prohramu-my-sozdavaly-dlia-toho.wav",
           "label": "we built this for a reason, done, complete",
           "sha256": "ee47c335e185271abb20f0dfd8911328adc6c5d4dbeaedcf46d14035cdb470f6"
         },
         {
-          "file": "sounds/Опохмеляк.wav",
+          "file": "sounds/Opokhmeliak.wav",
           "label": "shout of relief, done, finished",
           "sha256": "a8ccb1c770e5711457ac56f54504b695fc63cf2a90a98a82a6057f6d65ea057f"
         }
@@ -280,57 +280,57 @@
     "task.error": {
       "sounds": [
         {
-          "file": "sounds/Хто-це-сказав-Підніміться-Я-тобі-поясню.wav",
+          "file": "sounds/Khto-tse-skazav-Pidnimitsia-Ya-tobi-poiasniu.wav",
           "label": "who said that, stand up, question",
           "sha256": "838c970111aa10242ad5c6375d81743a0b2679965e1e1c3c1a07c111e0c60e33"
         },
         {
-          "file": "sounds/За-40-гривень-штани.wav",
+          "file": "sounds/Za-40-hryven-shtany.wav",
           "label": "amazing, great find, wow",
           "sha256": "e149adc2e85fda898e3e9e5c0a313ab2908bc5e8d04e288b26e44e378cf71097"
         },
         {
-          "file": "sounds/Пропало-все-2.wav",
+          "file": "sounds/Propalo-vse-2.wav",
           "label": "everything is lost, failed",
           "sha256": "1aff7f6289157e7e6c50b6b0ebf34ecc7eb06596152e6f5be253108847251e07"
         },
         {
-          "file": "sounds/Мені-подобається-як-воно-горить.wav",
+          "file": "sounds/Meni-podobaietsia-yak-vono-horyt.wav",
           "label": "I like how it burns, broke, wrong",
           "sha256": "94a3a3baf49f41a9028d87a98dc54a487bfc8b843de96c9a872c37b5a114cbf8"
         },
         {
-          "file": "sounds/Бачок-потік.wav",
+          "file": "sounds/Bachok-potik.wav",
           "label": "the tank leaked, broke, wrong",
           "sha256": "8e1d90d3590928a1eb151b5514fafe3beaa8f1bda78840ef278d972eaead7022"
         },
         {
-          "file": "sounds/Такий-жах.wav",
+          "file": "sounds/Takyi-zhakh.wav",
           "label": "such horror, bad, wrong",
           "sha256": "be94b4b591b6859d49cce3d96de32e3ab8ac599fd66dca965d3dcff5ede6b14f"
         },
         {
-          "file": "sounds/Алло-ти-що-плачеш.wav",
+          "file": "sounds/Allo-ty-shcho-plachesh.wav",
           "label": "are you crying, sad, failed",
           "sha256": "98cfa6eb52959c45276dffa3b1aac8b4d9d414569e36c9286b117c05201cb967"
         },
         {
-          "file": "sounds/Боже-які-кончені.wav",
+          "file": "sounds/Bozhe-yaki-koncheni.wav",
           "label": "oh god how broken, bad, wrong",
           "sha256": "12f8e2d51b3cbb37d46b161da44e2ab477501af63333df987b067a0b378cfe73"
         },
         {
-          "file": "sounds/Це-реально-мєрзость.wav",
+          "file": "sounds/Tse-realno-mierzost.wav",
           "label": "this is disgusting, bad, wrong",
           "sha256": "80d0b2ffb4a79d2c9219200d09de2235b7d9764a2fe85b3f978c82785dc9887b"
         },
         {
-          "file": "sounds/Я-дуже-злий.wav",
+          "file": "sounds/Ya-duzhe-zlyi.wav",
           "label": "I am very angry, furious, bad",
           "sha256": "53d7ec758155a9623e0d1211d8a09ce65376e206ce9a0263b09150c987bd1e9f"
         },
         {
-          "file": "sounds/Я-позвоню-Баканову-по-поводу-цього-черту.wav",
+          "file": "sounds/Ya-pozvoniu-Bakanovu-po-povodu-tsoho-chertu.wav",
           "label": "I will call about this, wrong, escalate",
           "sha256": "ab39320b0b879506d2ca2ae7845ccd11194ac64b40c10debe9e01984c20ad7e5"
         }
@@ -339,32 +339,32 @@
     "resource.limit": {
       "sounds": [
         {
-          "file": "sounds/Тебе-ніхто-денег-не-дасть.wav",
+          "file": "sounds/Tebe-nikhto-deneh-ne-dast.wav",
           "label": "nobody will give you money, limit, out of fuel",
           "sha256": "68bd25a54dbf90083666bb33c1ad098686e0e2599f7fd97484a9108b5ee17c69"
         },
         {
-          "file": "sounds/Є-проблеми-про-які-не-говорять.wav",
+          "file": "sounds/Ye-problemy-pro-yaki-ne-hovoriat.wav",
           "label": "problems nobody talks about, limit",
           "sha256": "bc344b829f3e8ab68779ba9571eaaefa42b94be1f273e53aaebe56ae75a8ca87"
         },
         {
-          "file": "sounds/Шлюхи-ми-продажні-простітутки-ми-політичні.wav",
+          "file": "sounds/Shliukhy-my-prodazhni-prostitutky-my-politychni.wav",
           "label": "angry shouting, furious, bad",
           "sha256": "73297c435eae311427115357415664c13fe4548c81106d7dd09ad391af81758e"
         },
         {
-          "file": "sounds/Ну-що-поробиш-фортуна-повернулася-до-нього-іншим.wav",
+          "file": "sounds/Nu-shcho-porobysh-fortuna-povernulasia-do-noho-inshym.wav",
           "label": "fortune turned the other way, bad luck",
-          "sha256": "e146977aa0ea6ec11dba3bc2cadae5ce2bcb57017f943e0abc2f30a984dfc3b7"
+          "sha256": "0a4eaf9a699ac2d6d0571d29c0959675b475bf2ff2d3416cd7d37886ace73654"
         },
         {
-          "file": "sounds/Може-я-тоже-хочу-шоколадку.wav",
+          "file": "sounds/Mozhe-ya-tozhe-khochu-shokoladku.wav",
           "label": "maybe I want chocolate too, impatient",
           "sha256": "067c79dd2c489f9c877013057eaf0976b0d33fd069b01a0629b29bf82545e34d"
         },
         {
-          "file": "sounds/По-ці-руки-нічого-не-крали.wav",
+          "file": "sounds/Po-tsi-ruky-nichoho-ne-kraly.wav",
           "label": "these hands stole nothing, tired, out of fuel",
           "sha256": "9bbd134c88005850a75a3ffe4f1c681db58901bdfa23c8c6936a9787a25dd500"
         }
@@ -373,37 +373,37 @@
     "user.spam": {
       "sounds": [
         {
-          "file": "sounds/Смотри-суй-п.wav",
+          "file": "sounds/Smotry-sui-p.wav",
           "label": "angry swearing, stop it",
           "sha256": "36a6e0de39ff42b4bb02607ae2a46dcdc3fedcba9b6349045936b71c2ee9c62c"
         },
         {
-          "file": "sounds/Для-чого-нам-читати-те.wav",
+          "file": "sounds/Dlia-choho-nam-chytaty-te.wav",
           "label": "why read what we already heard, too many, again",
           "sha256": "116a9cb0a100ccfaed5d7d64eebf07a2a6631f5e3064bafe167f46c27f8c23f5"
         },
         {
-          "file": "sounds/Тобто-ти-звіздой-почувствував-скажи.wav",
+          "file": "sounds/Tobto-ty-zvizdoi-pochuvstvuvav-skazhy.wav",
           "label": "you feel like a star, mocking, impatient",
           "sha256": "82a0fca9f527566f4edbbf7e6c12a043ba0c490f3613b8e071a95a8d5bb79489"
         },
         {
-          "file": "sounds/Слухай-ти-можеш-не-кричати-Уже-надоїв.wav",
+          "file": "sounds/Slukhai-ty-mozhesh-ne-krychaty-Uzhe-nadoiv.wav",
           "label": "stop shouting, you have worn me out, patience",
           "sha256": "192e22450f10fe53f9f4f1769a9462232ed0928172035f814fb70a7afa227572"
         },
         {
-          "file": "sounds/Не-треба-скігліти-треба-брати-лопату.wav",
+          "file": "sounds/Ne-treba-skihlity-treba-braty-lopatu.wav",
           "label": "stop whining, take a shovel, get to work",
           "sha256": "48fcf21a09417fd8f35b209cdbc02ba19205af212e1326ce2aa9a9b7ca762431"
         },
         {
-          "file": "sounds/Вийди-отсюди-2.wav",
+          "file": "sounds/Vyidy-otsiudy-2.wav",
           "label": "get out of here, go away, stop",
           "sha256": "0c62ab99587e6a403fd0069d3fde9a38302d769150aabc2c505821b5ef336009"
         },
         {
-          "file": "sounds/Нікуй-собі.wav",
+          "file": "sounds/Nikui-sobi.wav",
           "label": "no way, disbelief, impatient",
           "sha256": "419d4377434f4e1aa19fe7de819feb5917836b19195e28d599a0be03f3019036"
         }

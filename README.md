@@ -34,7 +34,14 @@ score clips by meaning (rather than picking at random) will fit the clip to the
 moment — a short easy task gets a different "done" than a long grind.
 
 All audio is 48 kHz mono WAV, loudness-matched to −16 LUFS / −1.5 dBTP, so
-nothing jumps in volume relative to anything else.
+nothing jumps in volume relative to anything else. Filenames are transliterated
+to ASCII (KMU 2010) so they survive URL fetching everywhere.
+
+## Contains strong language
+
+Roughly a sixth of the clips are unfiltered swearing — this is meme audio from
+the internet, not a curated safe-for-work set. Judge accordingly before turning
+it on in an open-plan office. The three preview clips are clean.
 
 ## Rights
 
